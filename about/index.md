@@ -38,4 +38,4 @@ The creative methods work through these choices in [image and sequence](https://
 
 The story lets a reader encounter a world before being given an explanation for it. The Vedic-world inquiry and the creative methods can each be read on their own. A traditional account may inform a scene without becoming its script; a method may suggest a technique without becoming a finished page. These crossings are part of how Sleepwalker is taking shape.
 
-[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe)
+[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe?utm_source=sleepwalker.in&utm_medium=referral&utm_campaign=rawthoughts-newsletter&utm_content=newsletter-about)

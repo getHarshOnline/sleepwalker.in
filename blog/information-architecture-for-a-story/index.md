@@ -36,9 +36,9 @@ Information architecture helps when it makes those dependencies legible. Instead
 
 ## Belief is not the whole state
 
-Continue the bell example. Suppose the late arrival is frightened when the two witnesses meet later, and the first witness offers support without explaining the event. Trust between them might improve while neither person's knowledge of the bell's cause changes. If a model of the story folds trust and confidence about causes into one score, support becomes evidence by accident. Keeping those states distinct allows a person to feel safer with somebody while still doubting their account.
+Continue the bell example. Suppose the late arrival is frightened when the two witnesses meet later, and the first witness offers support without explaining the event. Trust between them might improve while neither person's knowledge of the bell's cause changes. If a model of the story folds trust and confidence about causes into one score, the support the first witness offers starts to count as evidence about the bell, by accident. Keeping those states distinct allows a person to feel safer with somebody while still doubting their account.
 
-An institution introduces another path. It receives a genuine account of the bell, but without the stopped clock that would have made it doubt the time. Its staff can become more confident and choose the wrong intervention without anybody inventing a false observation. Restoring the clock to the account changes that inference and the decisions based on it. It need not erase the trust that grew between the witnesses, or undo the consequences of the intervention already made. State changes travel through their particular relationships; one correction is not a reset of the world.
+An institution introduces another path. It receives a genuine account of the bell, but without the stopped clock that would have made it doubt the time. Its staff can become more confident and choose the wrong intervention without anybody inventing a false observation. Restoring the clock to the account changes that inference and the decisions based on it. It need not erase the trust that grew between the witnesses, or undo the consequences of the intervention already made. Each change travels through its own relationships; one correction does not reset the world.
 
 The drawings can change too. A remembered scene might lose colour or break into fragments as a witness begins to doubt their interpretation. The bell still rang at noon. Fear might change how the witness is framed without moving the clock. The image needs to let us distinguish whose experience changed and what they are remembering; otherwise a changed palette can look like a changed event.
 
@@ -65,13 +65,13 @@ I still have to decide what to do with what the model shows me. Eventually the r
 
 ## Following a revision through the bell example
 
-The essay uses a neutral mystery example, not a Sleepwalker scene. To examine a revision, give that example a few additional stipulated facts: the first witness leaves at 12:15, the third arrives at 12:30, and the bell rings once at noon. The first witness hears it; the third learns about it through the later account. The stopped clock is a separate observation, not a reliable timestamp for the ringing.
+The essay's bell is an invented mystery, kept apart from Sleepwalker's own scenes. To follow a revision through it, give the example a few more facts: the first witness leaves at 12:15, the third arrives at 12:30, and the bell rings once at noon. The first witness hears it; the third learns about it through the later account. The stopped clock is a separate observation, not a reliable timestamp for the ringing.
 
 <a id="gazette-notes-moving-the-event-to-one-o-clock"></a>
 
 ### Moving the event to one o'clock
 
-This edit invalidates the first witness's opportunity to hear the bell under the stated schedule. It also makes direct hearing possible for the third witness, assuming they remain there. The narrative can retain the first witness's account only by making a further choice: change the departure, change the account's source, or make the account mistaken. Each choice leads to a different story.
+Now the first witness has left by the time the bell rings, so they cannot hear it. The third witness, if they are still there, can hear it directly. The narrative can retain the first witness's account only by making a further choice: change the departure, change the account's source, or make the account mistaken. Each choice leads to a different story.
 
 The revision therefore travels through event → presence → opportunity → knowledge → any action depending on that knowledge. It does not automatically travel through every reference to the clock. That object becomes affected only if a scene has connected it to the changed event.
 
@@ -85,9 +85,9 @@ Keep all event times unchanged and show the first witness's account before the s
 
 ### Changing a belief
 
-Suppose the second witness interprets the stopped clock as the time of the bell. Correcting that belief need not change the observed face of the clock. It changes whatever inference or action used the reading as a timestamp. A scene that only describes the clock can remain intact; a scene that relies on the mistaken time needs reconsideration.
+Suppose the second witness interprets the stopped clock as the time of the bell. Correcting that belief need not change the observed face of the clock. It changes whatever inference or action used the reading as a timestamp. A scene that only describes the clock can remain intact; a scene that relies on the mistaken time needs another look.
 
-An ambiguous editorial instruction has become several concrete choices with different consequences. A graph of these stipulated relationships would expose the affected scenes; deciding which revision makes the better story remains the author's work.
+An ambiguous instruction to revise has turned into several concrete choices, each with its own consequences. A graph of these relationships would show the scenes each revision touches, and the author decides which revision makes the better story.
 
 | Revision | Dependency that changes | What can remain intact |
 | --- | --- | --- |

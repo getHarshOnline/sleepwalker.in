@@ -14,9 +14,9 @@ The detail that holds my attention is not just the size of the universe. It is t
 
 ## The ordinary survives the extraordinary
 
-The following [verses, 12.9.28–29](https://vedabase.io/en/library/sb/12/9/28-29/), do not remain at the level of abstract cosmic grandeur. The account includes rivers, settlements, occupations and the divisions of time. In [12.9.30](https://vedabase.io/en/library/sb/12/9/30/), the witness recognises his own hermitage before the child's exhalation returns him to the waters.
+The following [verses, 12.9.28–29](https://vedabase.io/en/library/sb/12/9/28-29/), come down from abstract cosmic grandeur to rivers, settlements, occupations and the divisions of time. In [12.9.30](https://vedabase.io/en/library/sb/12/9/30/), the witness recognises his own hermitage before the child's exhalation returns him to the waters.
 
-That movement changes the frame without making the particulars irrelevant. Rivers, work and the divisions of time give the witness more than an abstract universe to contemplate. Recognition reaches as far as his own hermitage, something intimate within the immense account. My reading is that an altered perspective can make familiar life strange without making it disposable. The encounter's force comes through the persistence of particulars in a place where the witness did not expect them.
+That movement changes the frame. Rivers, work and the divisions of time give the witness a lived world to recognise. Recognition reaches as far as his own hermitage, something intimate within the immense account. My reading is that an altered perspective can make familiar life strange without making it disposable. The encounter's force comes through the persistence of particulars in a place where the witness did not expect them.
 
 <a id="the-witness-gives-the-scale-somewhere-to-land"></a>
 
@@ -28,7 +28,7 @@ A diagram can show one container inside another. A narrative gives the change to
 
 ## An image could preserve the relationship
 
-A visual response might hold one ordinary detail through a radical change of scale: a river, a place, a recognisable human silhouette. The large world needs the small witness, and the witness needs something recognisable within the large world. Keeping that relationship in the composition could make scale felt through the particulars that survive it.
+In a visual response, I might hold one ordinary detail through a radical change of scale: a river, a place, a recognisable human silhouette. The large world needs the small witness, and the witness needs something recognisable within the large world. Keeping that relationship in the composition could make scale felt through the particulars that survive it.
 
 I would delay the hermitage rather than place it in the opening diagram. First the reader encounters the unexpected world; only then does a small familiar shape bring it close. The visual sequence can let recognition happen, instead of labelling a nested universe before the witness has found his place in it.
 
@@ -62,7 +62,7 @@ The second response still needs more than a caption saying “his hermitage”. 
 | Nested containment diagram | Child, world and witness as simultaneous relations | Little of the sequence of discovery |
 | Ordered panels | Entry, encounter and return as successive experiences | The hermitage until recognition becomes consequential |
 
-Giving the reader information earlier is not necessarily a lesser choice. It can make the witness's hesitation, disbelief or eventual recognition the centre of attention. Withholding it instead puts discovery at the centre. The arrangement earns its form through the encounter it makes possible, not through a contest over which picture is more cosmically accurate.
+Giving the reader information earlier is not necessarily a lesser choice. It can make the witness's hesitation, disbelief or eventual recognition the centre of attention. Withholding it instead puts discovery at the centre. The arrangement earns its form through the encounter it makes possible.
 
 
 

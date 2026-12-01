@@ -28,7 +28,7 @@ Read [Markandeya’s encounters](https://sleepwalker.in/collections/vedic-world-
 
 A character must remain recognisable when the view changes. Moving a speech balloon can change who witnessed an event. A page turn can reveal a relationship that no individual image contained.
 
-The creative methods work through these choices in [image and sequence](https://sleepwalker.in/collections/creative-methods/from-frame-to-sequence/) and [lettering](https://sleepwalker.in/collections/creative-methods/words-and-the-space-around-them/). Generative workflows make alternatives easier to explore; composition, controlled refinement and reading at the intended size give those alternatives a deliberate form.
+The creative methods work through these choices in [image and sequence](https://sleepwalker.in/collections/creative-methods/from-frame-to-sequence/) and [lettering](https://sleepwalker.in/collections/creative-methods/words-and-the-space-around-them/). Generative workflows make it easier to try alternatives; those alternatives take a deliberate form through composing the page, refining it while keeping what must stay the same, and reading it at the size a reader will see it.
 
 [Creative methods](https://sleepwalker.in/collections/creative-methods/)
 
@@ -36,4 +36,6 @@ The creative methods work through these choices in [image and sequence](https://
 
 ## Different ways into the same questions
 
-The story lets a reader encounter a world before being given an explanation for it. The essays of the Vedic-world inquiry can stay with a passage or a question, while the creative methods examine the decisions that give an encounter its form. Each can be read independently. A traditional account may inform a scene without becoming its script; a method may suggest a technique without becoming a finished page. These crossings are part of how Sleepwalker is taking shape.
+The story lets a reader encounter a world before being given an explanation for it. The Vedic-world inquiry and the creative methods can each be read on their own. A traditional account may inform a scene without becoming its script; a method may suggest a technique without becoming a finished page. These crossings are part of how Sleepwalker is taking shape.
+
+[Sign up for RawThoughts newsletter](https://newsletter.rawthoughts.in/subscribe)

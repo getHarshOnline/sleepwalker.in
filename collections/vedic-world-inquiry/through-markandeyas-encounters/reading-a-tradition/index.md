@@ -16,13 +16,13 @@ What would I ask for after seeing a world inside a child? Greater sight, perhaps
 
 The familiar image of Markandeya inside a child's breath can end with cosmic amazement. The *Bhāgavata* continues. After the encounter, [12.10.2](https://vedabase.io/en/library/sb/12/10/2/) gives the sage a prayer in which māyā can appear in the guise of knowledge and bewilder even divine beings. In the Bhaktivedanta Book Trust translation, he responds by taking shelter in Hari. The narrative's answer is devotional, not a better diagram of the universe. That changes the question I bring back to the encounter: what does seeing something immense do to the witness's confidence in what he knows?
 
-A spectacular revelation often gives a fictional character new explanatory power. Here I find another possibility. The experience can alter the relation to explanation itself. If apparent knowledge can participate in bewilderment, another impressive account need not resolve the difficulty. That is my reading of the narrative turn, rather than an argument that studying the world is futile. The text's devotional response and my question about confidence meet without becoming the same statement.
+A spectacular revelation often gives a fictional character new explanatory power. Here I find another possibility. The experience can change how the witness relates to explanation itself. If what looks like knowledge can be part of the bewilderment, another impressive account need not resolve the difficulty. That is my reading of the narrative turn, rather than an argument that studying the world is futile. The text answers with devotion, and my question is about confidence. The two meet, and each remains what it is.
 
 <a id="the-heart-is-another-setting"></a>
 
 ## The heart is another setting
 
-The next encounter moves inward. In [12.10.9](https://vedabase.io/en/library/sb/12/10/9/), Markandeya's absorption is so complete that he does not notice Shiva and Uma arriving. [12.10.10](https://vedabase.io/en/library/sb/12/10/10/) describes Shiva entering the hidden space of his heart, comparing the entrance to air passing through an opening. The cosmographic witness is now the site of an encounter he did not perceive externally. The narrative can make an enormous world intimate without shrinking its significance.
+The next encounter moves inward. In [12.10.9](https://vedabase.io/en/library/sb/12/10/9/), Markandeya's absorption is so complete that he does not notice Shiva and Uma arriving. [12.10.10](https://vedabase.io/en/library/sb/12/10/10/) describes Shiva entering the hidden space of his heart, comparing the entrance to air passing through an opening. The witness who saw the cosmos is now himself the place of an encounter, one he did not perceive externally. The narrative can make an enormous world intimate without shrinking its significance.
 
 What attracts me is the movement between settings. The sage recognises his hermitage inside the cosmic child; later a divine visitor enters the sage's interior. A simple inside-and-outside diagram cannot carry the whole relation, because whose interior it is and how the encounter happens both change. The text makes the reader follow a person through those changes. That attention to encounter is richer than assigning each figure one permanent function.
 
@@ -30,9 +30,9 @@ When a boon is offered, [12.10.34](https://vedabase.io/en/library/sb/12/10/34/) 
 
 The sequence has moved twice: from the witness seeing an immense world to a visitor entering the witness, then from extraordinary perception to a request about devotion. The boon does not merely reward how much he has seen. It concerns the relation he wishes to keep. That makes the final request an essential part of my reading, rather than an epilogue after the interesting cosmic scene.
 
-<a id="recognition-does-not-make-every-account-one-biography"></a>
+<a id="one-name-several-markandeya-stories"></a>
 
-## Recognition does not make every account one biography
+## One name, several Markandeya stories
 
 The short-life Markandeya, the encounter with death and Shiva, and the witness to dissolution invite comparison. They should not be joined merely because the name is familiar. Even within these two adjacent *Bhāgavata* chapters, a close reading discovers different relations: witness and world, knowledge and bewilderment, inner absorption and external arrival, gift and devotion. A comparison with another text needs the particular account it contributes, not a generic “Markandeya story” assembled from memory.
 

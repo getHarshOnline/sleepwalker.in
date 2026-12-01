@@ -18,7 +18,7 @@ An early extraction for Sleepwalker's website made this problem concrete. The re
 
 Consider a neutral sequence: a person notices a doorway, approaches it and turns back. Expression and pose change. The silhouette, proportions and clothing need enough continuity for the person to remain recognisable. The doorway moves within the frame as the viewpoint changes, but its relation to the room must still make sense.
 
-A continuity sheet describes the person across views; a pose guide describes the action; a composition sketch describes where that action sits. A seed records one generation input rather than defining any of these relationships. The [ControlNet paper](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) describes spatial conditioning through inputs such as edges, depth and pose, giving the process a way to hold some spatial relations more deliberately. Character recognition still depends on which features remain legible through the changed view, and narrative meaning depends on what the sequence does with them.
+A continuity sheet describes the person across views; a pose guide describes the action; a composition sketch describes where that action sits. A seed records one generation input and defines none of these relationships. The [ControlNet paper](https://openaccess.thecvf.com/content/ICCV2023/html/Zhang_Adding_Conditional_Control_to_Text-to-Image_Diffusion_Models_ICCV_2023_paper.html) describes spatial conditioning through inputs such as edges, depth and pose, giving the process a way to hold some spatial relations more deliberately. Character recognition still depends on which features remain legible through the changed view, and narrative meaning depends on what the sequence does with them.
 
 <a id="a-different-image-can-still-be-the-same-event"></a>
 
@@ -34,11 +34,11 @@ The stable relation gives the variation something to disturb. A repeated composi
 
 The doorway study can move through several visual registers without changing its event. In a lived view, clear silhouettes and a cool illuminated field keep the person near. In recovered memory, amber and worn print can change the material distance while retaining the doorway and the gesture. A dream might begin with those same particulars and break only one relation: the opening grows beyond the wall that contains it, while the hand and the room remain recognisable. The impossible scale becomes legible because the rest of the image continues to honour the ordinary setting.
 
-That single break is more useful than unrestricted surrealism. If the face, room, pose and viewpoint all drift, the reader cannot locate what became impossible. A maskable transformation also gives production a tractable question: preserve the agreed identity and geometry, then apply the intended break to the chosen relation. Dream logic has become a compositional operation rather than a prompt for strangeness.
+That single break is more useful than unrestricted surrealism. If the face, room, pose and viewpoint all drift, the reader cannot locate what became impossible. A change confined to a mask also gives the work a question it can answer: keep the agreed identity and geometry, then break only the chosen relation. Dream logic becomes a decision about composition rather than a prompt for strangeness.
 
 For a study in corrupted attribution, I could repeat two nearly symmetric panels and alter just a shadow or the direction of a speech-balloon tail. The observation remains familiar while the reader's account of who acted becomes uncertain. The altered detail has to survive the intended viewing size; a clue that only exists at production resolution cannot do the same work on a phone. The change gives uncertainty a visible location in an otherwise familiar composition.
 
-Resolution need not erase the difference. Two viewpoints could retain distinct palettes on one spread while their shared spatial relation finally aligns. The views become intelligible together, not interchangeable. In that possibility, continuity preserves both recognition and plurality: the same encounter can be followed through more than one way of seeing it.
+When the sequence resolves, the difference can stay. Two viewpoints could retain distinct palettes on one spread while their shared spatial relation finally aligns. The views become intelligible together, not interchangeable. In that possibility, continuity preserves both recognition and plurality: the same encounter can be followed through more than one way of seeing it.
 
 | Register | Relation retained | Deliberate variation |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ A second comparison keeps the intended action and staging but changes the materi
 
 **Compare the sequence at all three viewing scales.** A frame can succeed at one scale and fail at another. The point of comparing them is to find where the reading breaks, not to give every render an identical checklist score.
 
-The comparisons separate identity, staging and treatment sufficiently to make a failed sequence informative about the next revision.
+Because the comparisons keep identity, staging and treatment apart, a failed sequence informs the next revision.
 
 
 

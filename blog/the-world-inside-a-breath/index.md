@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # The world inside a breath
 
-A breath gives an immense world somewhere intimate to begin. Attend to its beginning and end, then imagine an entire life passing within it. From inside that life there were mornings, work, waiting and people who mattered. From the other frame, barely a moment. What would let a reader encounter both scales without losing the person inside the smaller one?
+Follow a breath from beginning to end, then imagine an entire life passing inside it. From inside that life there are mornings, work, waiting and people who matter. From the other frame, barely a moment. How do you let the reader feel both scales and keep sight of the person living through the smaller one?
 
 This is one of the questions behind Sleepwalker. In [Breath of Cosmos](https://getharsh.in/blog/breath-of-cosmos/) (on getHarsh), I begin with a breathing pattern as an input to an imagined model of consciousness, then extend the comparison into cosmic time. The argument makes a definite choice: the cosmic duration is unbounded, while the human breath remains a finite, nonzero interval. Its ratio is infinite. Here I want to follow what that construction makes possible for a story and an image.
 
@@ -56,7 +56,7 @@ A graphic novel can make that discovery happen through sequence. A place first e
 
 That brings the cosmic question into the craft of [keeping something recognisable through a sequence](https://sleepwalker.in/collections/creative-methods/from-frame-to-sequence/continuity-is-more-than-a-seed/). Which feature must survive? Where should the reader first notice the difference? What can the witness recognise before they can explain it? These are decisions an author can work on without asking the picture to prove a theory of consciousness.
 
-A small experience can be contained within a larger account and still be the experience through which that account becomes available. The breath supplies a rhythm. The construction opens the scale. The witness brings a world into the encounter, and the story has to let us feel what happens when that world is no longer the whole.
+A small experience can sit inside a larger account and still be the way into it. The breath supplies a rhythm. The construction opens the scale. The witness brings a world into the encounter, and the story has to let us feel what happens when that world is no longer the whole.
 
 
 ## Article notes
@@ -65,7 +65,7 @@ A small experience can be contained within a larger account and still be the exp
 
 ## A finite period beside the unbounded construction
 
-A finite comparison provides a useful step towards the essay's change of scale. It combines a textual period, a calendar convention and a chosen interval. The 4.32 million human years comes from the commentary accompanying [Bhāgavata Purāṇa 3.11.18](https://vedabase.io/en/library/sb/3/11/18/); the 365-day year and seven-second breath are the illustration's choices. The arithmetic can be examined by changing those choices separately.
+Before the essay's unbounded case, count a finite one. The count combines a period from the text, a calendar convention and a chosen breath interval. The 4.32 million human years comes from the commentary accompanying [Bhāgavata Purāṇa 3.11.18](https://vedabase.io/en/library/sb/3/11/18/); the 365-day year and seven-second breath are the illustration's choices. You can test the arithmetic by changing those choices one at a time.
 
 $$
 N=\frac{4{,}320{,}000\times365\times24\times60\times60}{7}\approx1.9462\times10^{13}.

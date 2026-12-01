@@ -8,7 +8,7 @@ Author: Harsh Joshi
 
 # Words and the space around them
 
-Put “I saw it” beside two figures. A balloon pointing to the nearer figure makes one person the witness; a tail reaching towards the other changes who claims to have seen. Put the words in an established memory caption instead, and the moment of speaking may lie elsewhere. The sentence has not changed. Its place on the page has changed the account it gives us.
+Put “I saw it” beside two figures. A balloon pointing to the nearer figure makes one person the witness; a tail reaching towards the other changes who claims to have seen. Put the words instead in the caption style the comic has already used for memories, and they may have been spoken at another time altogether. The sentence has not changed. Its place on the page has changed the account it gives us.
 
 That makes lettering part of the story's evidence. If a later panel reveals that the apparent speaker was repeating somebody else's account, the first arrangement must have left room for that discovery. An arbitrary tail or a decorative change of type would spend the reader's attention on a relation the story never meant to offer. Ambiguity can be deliberate, but it needs a relationship worth being uncertain about.
 
